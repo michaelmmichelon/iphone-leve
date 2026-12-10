@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR" data-app="iphone">
+<head>
+  <meta charset="utf-8">
+  <!-- viewport-fit=cover: a página ocupa a tela toda (inclusive atrás do notch);
+       as margens seguras são devolvidas com env(safe-area-inset-*) no CSS. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>iPhone Leve</title>
+  <meta name="description" content="Checklist para deixar o iPhone mais rápido, registro de bateria e armazenamento, atalhos">
+
+  <!-- Tudo que o Safari usa quando o app é adicionado à Tela de Início -->
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="iPhone Leve">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="apple-touch-icon" href="icones/icone-180.png">
+  <link rel="icon" href="icones/icone-192.png">
+  <meta name="theme-color" content="#f6f6f8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f0f12" media="(prefers-color-scheme: dark)">
+
+  <link rel="stylesheet" href="tema.css">
+  <link rel="stylesheet" href="app.css">
+  <script src="ui.js"></script>
+</head>
+<body>
+  <header class="barra-app">
+    <div class="marca">
+      <div class="marca-icone"><i data-icone="atividade"></i></div>
+      <h1 id="titulo">iPhone Leve <small id="subtitulo"></small></h1>
+    </div>
+    <div class="acoes-barra"><span data-botao-tema></span></div>
+  </header>
+
+  <main class="pagina" id="conteudo"></main>
+
+  <nav class="abas" aria-label="Seções">
+    <button data-tela="inicio" aria-current="page"><i data-icone="casa" data-tamanho="22"></i><span>Início</span></button>
+    <button data-tela="guia"><i data-icone="lista" data-tamanho="22"></i><span>Guia</span></button>
+    <button data-tela="atalhos"><i data-icone="fogo" data-tamanho="22"></i><span>Atalhos</span></button>
+    <button data-tela="registro"><i data-icone="grafico" data-tamanho="22"></i><span>Registro</span></button>
+    <button data-tela="ajustes"><i data-icone="engrenagem" data-tamanho="22"></i><span>Ajustes</span></button>
+  </nav>
+
+  <script src="conteudo.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
